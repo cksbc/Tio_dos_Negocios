@@ -19,17 +19,17 @@
 Carregar os arquivos via código, como descrito abaixo.
 
 ```Python
-import pandas as pd
 import json
+import pandas as pd
 
-# CSVs
+# Carregar CSVs
 historico = pd.read_csv('data/historico_atendimento.csv')
 transacoes = pd.read_csv('data/transacoes.csv')
 
-# JSONs
-with open('data/perfil_investidor.json, 'r', encoding='utf-8') as f:
+# Carregar JSONs
+with open('data/perfil_investidor.json', 'r', encoding='utf-8') as f:
   perfil = json.load(f)
-with open('data/produtos_financeiros.json, 'r', encoding='utf-8') as f:
+with open('data/produtos_financeiros.json', 'r', encoding='utf-8') as f:
   produtos = json.load(f)
 ```
 
